@@ -145,6 +145,8 @@ Servers for specific DevOps tools and operations.
 - [j4c0bs/mcp-server-sql-analyzer](https://github.com/j4c0bs/mcp-server-sql-analyzer) - SQL analysis, linting, and dialect conversion using SQLGlot
 - [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) - Securely store and access API keys across projects using macOS Keychain
 - [joshuarileydev/app-store-connect-mcp-server](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) - Communicate with App Store Connect API for iOS Developers
+- [foredstudio/oleg-x402-tools](https://github.com/foredstudio/oleg-x402-tools) - Remote MCP server (`https://x402.fored.id/mcp`) with 71 DevSecOps & verification tools (DNS/TLS, HTTP headers, X.509 certs, OpenAPI security linting, RDAP, email auth, npm/PyPI/GitHub supply-chain audits) and 38+ x402 Base USDC endpoints
+
 
 ## 🧩 Miscellaneous
 
