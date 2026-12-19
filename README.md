@@ -146,6 +146,8 @@ Servers for specific DevOps tools and operations.
 - [Jktfe/serveMyAPI](https://github.com/Jktfe/serveMyAPI) - Securely store and access API keys across projects using macOS Keychain
 - [joshuarileydev/app-store-connect-mcp-server](https://github.com/JoshuaRileyDev/app-store-connect-mcp-server) - Communicate with App Store Connect API for iOS Developers
 
+- [ClickHouse/loom](https://github.com/ClickHouse/loom) - Open-source (Apache-2.0), self-hosted context plane for coding agents over Streamable HTTP MCP: persistent code-linked memory with automatic stale-memory detection, code index, document search, decision records, and Kubernetes Helm deployment.
+
 ## 🧩 Miscellaneous
 
 Other useful servers for DevOps practitioners.
