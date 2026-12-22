@@ -136,6 +136,7 @@ Servers for specific DevOps tools and operations.
 
 - [api7/apisix-mcp](https://github.com/api7/apisix-mcp) - Support for querying and managing resources in Apache APISIX
 - [automation-ai-labs/mcp-link](https://github.com/automation-ai-labs/mcp-link) - Seamlessly integrate any API with AI agents using OpenAPI Schema
+- [claytoncybersecurity/claytoncyber-mcp](https://github.com/claytoncybersecurity/claytoncyber-mcp) - Remote zero-auth DevSecOps MCP (`https://claytoncyber.com/mcp/devsecops`, 19 static offline tools): Terraform/OpenTofu HCL, Kubernetes, Dockerfile, GitHub Actions, IAM, OpenAPI 3.1, JSON Schema diff, SBOM/dependency, DNS zone takeover, CSP/CORS/JWT/OAuth/SSH/Nginx TLS, ReDoS regex, CIDR subnet, and Cloud/AI FinOps auditors
 - [delano/postman-mcp](https://github.com/delano/postman-mcp) - Interact with Postman API
 - [flipt-io/mcp-server-flipt](https://github.com/flipt-io/mcp-server-flipt) - Enable AI assistants to interact with feature flags in Flipt
 - [gofireflyio/firefly-mcp](https://github.com/gofireflyio/firefly-mcp) - Integrate, discover, manage, and codify cloud resources with Firefly
