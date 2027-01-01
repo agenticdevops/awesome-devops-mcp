@@ -154,6 +154,7 @@ Other useful servers for DevOps practitioners.
 - [atomicchonk/roadrecon_mcp_server](https://github.com/atomicchonk/roadrecon_mcp_server) - Analyze ROADrecon results from Azure tenant enumeration
 - [BurtTheCoder/mcp-dnstwist](https://github.com/BurtTheCoder/mcp-dnstwist) - DNS fuzzing tool for detecting typosquatting and phishing
 - [BurtTheCoder/mcp-maigret](https://github.com/BurtTheCoder/mcp-maigret) - OSINT tool for collecting user account information from public sources
+- [KOLAYDER69/veselo-ai](https://github.com/KOLAYDER69/veselo-ai) - Remote OAuth 2.1 MCP server (`https://veselo.ai/mcp`) exposing 13 multimodal AI tools (LLMs, semantic rerank, TTS, STT, image, video) and unified OpenAI/Anthropic gateway
 - [BurtTheCoder/mcp-shodan](https://github.com/BurtTheCoder/mcp-shodan) - Query Shodan API for IP lookups, device searches, and vulnerability queries
 - [BurtTheCoder/mcp-virustotal](https://github.com/BurtTheCoder/mcp-virustotal) - Query VirusTotal API for URL scanning and file hash analysis
 - [fr0gger/MCP_Security](https://github.com/fr0gger/MCP_Security) - Query ORKL API for threat reports and intelligence
