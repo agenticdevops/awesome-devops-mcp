@@ -38,6 +38,7 @@ Servers for interacting with various cloud providers and services.
 
 - [alexei-led/aws-mcp-server](https://github.com/alexei-led/aws-mcp-server) - Secure AWS CLI command execution with pipes and templates for common AWS tasks in a Docker environment
 - [alexei-led/k8s-mcp-server](https://github.com/alexei-led/k8s-mcp-server) - Securely execute Kubernetes CLI commands (`kubectl`, `helm`, `istioctl`, `argocd`) using pipes in a Docker environment
+- [bharatsewani1993/nocodevista-mcp-server](https://github.com/bharatsewani1993/nocodevista-mcp-server) - NoCodeVista Zero-Ops AI Web Cloud: deploy static .zip or prompt-to-site websites via Remote MCP (https://api.nocodevista.com/mcp) with auto-SSL, Edge CDN, built-in Lead CRM forms, signed webhooks, and automatic llms.txt
 - [bright8192/esxi-mcp-server](https://github.com/bright8192/esxi-mcp-server) - VMware ESXi/vCenter management server providing REST API interfaces for VM management
 - [cloudflare/mcp-server-cloudflare](https://github.com/cloudflare/mcp-server-cloudflare) - Integration with Cloudflare services including Workers, KV, R2, and D1
 - [flux159/mcp-server-kubernetes](https://github.com/Flux159/mcp-server-kubernetes) - Typescript implementation for Kubernetes cluster operations on pods, deployments, services
